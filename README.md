@@ -1,8 +1,4 @@
 # plc-cycle-controller
-# PLC Cycle Controller (Simulated Siemens S7-1200)
-
-A timed multi-step cycle controller written in ladder logic and tested in the Virtuino Circuits simulator. It models a simplified sterilizer-style process (heat, hold, vent) with safety interlocks and fault handling.
-
 ## Features
 - Latching start/stop (seal-in) with a door interlock
 - Three chained on-delay timers sequencing HEAT (5 s), HOLD (5 s), and VENT (3 s)
